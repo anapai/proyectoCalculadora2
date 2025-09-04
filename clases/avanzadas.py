@@ -21,6 +21,11 @@ class Operaciones:
                 continue    
     
     def potencia(self):
-        pass
+        self.resultado = "La potencia de " + str(self.num1) + " elevado a " + str(self.num2) + " es igula a " + str(self.num1 ** self.num2)
+        
+    def raiz(self):
+        self.resultado = "La raiz  " + str(self.num2)  + " de " + str(self.num1) + " es igula a " + str(self.num1 ** (1/self.num2)
+
+
     def mostrarResultado(self):
         print(self.resultado)
